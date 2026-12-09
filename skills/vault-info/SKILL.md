@@ -10,7 +10,7 @@ Query ERC-4626 vault data (especially Yearn vaults) via the Kong REST API.
 ## API Base URL
 
 ```
-https://kong.yearn.farm/api/rest
+https://kong.yearn.fi/api/rest
 ```
 
 ## Endpoints
